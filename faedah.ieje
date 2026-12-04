@@ -1,7 +1,1 @@
-format: "planetbintang-kata-ieje/1"
-kata: "faedah"
-huruf_pertama: "f"
-huruf_kedua: "a"
-bahasa: "Indonesia"
-sumber_rujukan: "KBBI Daring — verifikasi diperlukan"
-status_definisi: "menunggu-impor-data-kbbi-resmi"
+{"kata":"faedah","bahasa":"id","sumber":"KBBI v6.1.0 wordlist"}
